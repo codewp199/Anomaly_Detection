@@ -1,0 +1,9 @@
+record_name,team,revenue,latency,error_count,satisfaction
+A1,North,12000,210,2,89
+A2,North,11850,205,1,91
+A3,South,12100,220,2,88
+A4,West,4000,980,12,35
+A5,East,11940,215,1,90
+A6,South,12220,208,2,87
+A7,West,3900,1025,14,31
+A8,East,11790,212,1,92
